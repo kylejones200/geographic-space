@@ -1,0 +1,18 @@
+course: ENVS 5716 Modeling Geographic Space
+run:
+  log_level: INFO
+  title: Geographic Space
+paths:
+  data_dir: data
+  outputs:
+    raster_model: data/raster_model.png
+    raster_analytics: data/raster_analytics.csv
+    variogram_empirical: data/variogram_empirical.csv
+    variogram_model: data/variogram_model.csv
+    variogram_plot: data/variogram.png
+npwgd:
+  query: PA_LOCATIONS_TDS
+parameters:
+  grid_size: 60
+  high_tds_percentile: 75
+  variogram_n_lags: 12

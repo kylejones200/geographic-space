@@ -1,0 +1,17 @@
+[project]
+name = "geographic-space"
+version = "0.1.0"
+description = "Raster TDS interpolation and high-salinity masking from NPWGD Pennsylvania produced-water data"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "rasterio>=1.3",
+    "scipy>=1.13",
+    "duckdb>=1.1",
+    "usgs-npwgd",
+]
+
+[tool.uv.sources]
+usgs-npwgd = { path = "../usgs-npwgd", editable = true }
